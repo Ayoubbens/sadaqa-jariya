@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123d31">
+
+    <title>صدقة جارية</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header-text">
+
+            <span class="small-title">
+                صدقة جارية
+            </span>
+
+            <h1>
+                عملٌ نرجو به الأجر
+            </h1>
+
+            <p>
+                اللهم اجعل هذا العمل خالصًا لوجهك الكريم
+            </p>
+
+        </div>
+
+        <div class="header-symbol">
+            🤲
+        </div>
+
+    </header>
+
+
+    <!-- ================= CONTENT ================= -->
+
+    <main class="content">
+
+        <!-- ================= HOME ================= -->
+
+        <section id="home" class="page active">
+
+            <div class="hero-card">
+
+                <div class="hero-icon">
+                    🤲
+                </div>
+
+                <span class="bismillah">
+                    بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ
+                </span>
+
+                <h2>
+                    اللهم اجعل هذا العمل نورًا وأجرًا
+                </h2>
+
+                <p>
+                    اللهم اجعل كل دعاء وذكر وقراءة قرآن
+                    في هذا التطبيق سببًا للخير والرحمة.
+                </p>
+
+            </div>
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span>🤍</span>
+
+                    <div>
+
+                        <h2>
+                            دعاء اليوم
+                        </h2>
+
+                        <p>
+                            دعاء يتجدد كل يوم
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="daily-dua">
+
+                <div class="dua-mark">
+                    “
+                </div>
+
+                <p id="dailyDua">
+                    اللهم اغفر لهم وارحمهم وعافهم واعفُ عنهم.
+                </p>
+
+                <div class="daily-actions">
+
+                    <button onclick="copyDailyDua()">
+                        📋 نسخ
+                    </button>
+
+                    <button onclick="shareDailyDua()">
+                        📤 مشاركة
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="section-heading simple">
+
+                <div>
+
+                    <span>✨</span>
+
+                    <div>
+
+                        <h2>
+                            الأقسام
+                        </h2>
+
+                        <p>
+                            اختر ما تريد
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <button
+                    class="feature-card green"
+                    onclick="openPage('duas')"
+                >
+
+                    <span>🤲</span>
+
+                    <strong>
+                        الأدعية
+                    </strong>
+
+                    <small>
+                        أدعية متنوعة
+                    </small>
+
+                </button>
+
+
+                <button
+                    class="feature-card gold"
+                    onclick="openPage('adhkar')"
+                >
+
+                    <span>📿</span>
+
+                    <strong>
+                        الأذكار
+                    </strong>
+
+                    <small>
+                        أذكار الصباح والمساء
+                    </small>
+
+                </button>
+
+
+                <button
+                    class="feature-card blue"
+                    onclick="openPage('quran')"
+                >
+
+                    <span>📖</span>
+
+                    <strong>
+                        القرآن الكريم
+                    </strong>
+
+                    <small>
+                        سور القرآن الكريم
+                    </small>
+
+                </button>
+
+
+                <button
+                    class="feature-card purple"
+                    onclick="openPage('people')"
+                >
+
+                    <span>🤍</span>
+
+                    <strong>
+                        رحمهم الله
+                    </strong>
+
+                    <small>
+                        دعاء ورحمة
+                    </small>
+
+                </button>
+
+
+                <button
+                    class="feature-card favorite-feature"
+                    onclick="openFavorites()"
+                >
+
+                    <span>⭐</span>
+
+                    <strong>
+                        المفضلة
+                    </strong>
+
+                    <small>
+                        أدعيتك المحفوظة
+                    </small>
+
+                </button>
+
+            </div>
+
+
+            <div class="stats-card">
+
+                <div>
+
+                    <span>🤲</span>
+
+                    <strong id="duaCount">
+                        0
+                    </strong>
+
+                    <small>
+                        دعاء
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    <span>📿</span>
+
+                    <strong id="tasbeehHome">
+                        0
+                    </strong>
+
+                    <small>
+                        ذكر
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    <span>⭐</span>
+
+                    <strong id="favoritesCount">
+                        0
+                    </strong>
+
+                    <small>
+                        مفضلة
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="quote-card">
+
+                <span>🤍</span>
+
+                <p>
+                    قد يغيب الإنسان عن أعيننا،
+                    لكنه لا يغيب عن دعائنا.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DUAS ================= -->
+
+        <section id="duas" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    🤲
+                </div>
+
+                <h2>
+                    الأدعية
+                </h2>
+
+                <p>
+                    اختر دعاءً واقرأه أو شاركه
+                </p>
+
+            </div>
+
+
+            <div class="dua-box">
+
+                <div class="dua-number">
+
+                    الدعاء
+
+                    <strong id="duaNumber">
+                        1
+                    </strong>
+
+                    من
+
+                    <strong id="duaTotal">
+                        1
+                    </strong>
+
+                </div>
+
+
+                <div class="dua-large-icon">
+                    🤲
+                </div>
+
+
+                <p id="duaText" class="dua-text">
+                    اللهم اغفر لهم وارحمهم وعافهم واعفُ عنهم.
+                </p>
+
+
+                <button
+                    id="favoriteButton"
+                    class="favorite-button"
+                    onclick="toggleFavorite()"
+                >
+                    ☆ إضافة إلى المفضلة
+                </button>
+
+
+                <div class="dua-navigation">
+
+                    <button onclick="previousDua()">
+                        → السابق
+                    </button>
+
+                    <button onclick="randomDua()">
+                        🎲 عشوائي
+                    </button>
+
+                    <button onclick="nextDua()">
+                        التالي ←
+                    </button>
+
+                </div>
+
+
+                <div class="dua-actions">
+
+                    <button onclick="copyDua()">
+                        📋 نسخ الدعاء
+                    </button>
+
+                    <button onclick="shareDua()">
+                        📤 مشاركة
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="remember-card">
+
+                <span>💚</span>
+
+                <p>
+                    اللهم اجعل هذا العمل سببًا للخير
+                    والرحمة والمغفرة.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FAVORITES ================= -->
+
+        <section id="favorites" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    ⭐
+                </div>
+
+                <h2>
+                    المفضلة
+                </h2>
+
+                <p>
+                    الأدعية التي اخترت حفظها
+                </p>
+
+            </div>
+
+
+            <div class="favorites-count-card">
+
+                <span>⭐</span>
+
+                <strong id="favoritesPageCount">
+                    0
+                </strong>
+
+                <small>
+                    دعاء محفوظ
+                </small>
+
+            </div>
+
+
+            <div
+                id="favoritesList"
+                class="favorites-list"
+            ></div>
+
+
+            <div
+                id="favoritesEmpty"
+                class="favorites-empty"
+                style="display:none;"
+            >
+
+                <div class="favorites-empty-icon">
+                    ☆
+                </div>
+
+                <h3>
+                    لا توجد أدعية مفضلة
+                </h3>
+
+                <p>
+                    اضغط على ⭐ أثناء قراءة أي دعاء
+                    لإضافته إلى المفضلة.
+                </p>
+
+                <button onclick="openPage('duas')">
+                    🤲 تصفح الأدعية
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ADHKAR ================= -->
+
+        <section id="adhkar" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    📿
+                </div>
+
+                <h2>
+                    أذكار الصباح والمساء
+                </h2>
+
+                <p>
+                    اذكر الله واهدِ الأجر لمن تحب
+                </p>
+
+            </div>
+
+
+            <!-- أذكار الصباح -->
+
+            <div class="adhkar-period-card">
+
+                <div class="adhkar-period-header">
+
+                    <div class="adhkar-period-icon">
+                        🌅
+                    </div>
+
+                    <div>
+                        <h3>
+                            أذكار الصباح
+                        </h3>
+
+                        <p>
+                            ابدأ يومك بذكر الله
+                        </p>
+                    </div>
+
+                </div>
+
+                <div
+                    id="morningAdhkar"
+                    class="adhkar-list"
+                ></div>
+
+            </div>
+
+
+            <!-- أذكار المساء -->
+
+            <div class="adhkar-period-card">
+
+                <div class="adhkar-period-header">
+
+                    <div class="adhkar-period-icon">
+                        🌙
+                    </div>
+
+                    <div>
+                        <h3>
+                            أذكار المساء
+                        </h3>
+
+                        <p>
+                            اختم يومك بذكر الله
+                        </p>
+                    </div>
+
+                </div>
+
+                <div
+                    id="eveningAdhkar"
+                    class="adhkar-list"
+                ></div>
+
+            </div>
+
+
+            <div class="dhikr-card">
+
+                <span>✨</span>
+
+                <p>
+                    لا إله إلا الله وحده لا شريك له،
+                    له الملك وله الحمد وهو على كل شيء قدير.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= QURAN ================= -->
+
+        <section id="quran" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    📖
+                </div>
+
+                <h2>
+                    القرآن الكريم
+                </h2>
+
+                <p>
+                    كتاب الله نور وهدى
+                </p>
+
+            </div>
+
+
+            <div class="quran-info-card">
+
+                <div class="quran-info-icon">
+                    📖
+                </div>
+
+                <h3>
+                    سور القرآن الكريم
+                </h3>
+
+                <p>
+                    114 سورة من كتاب الله
+                </p>
+
+            </div>
+
+
+            <div class="quran-search">
+
+                <input
+                    type="search"
+                    id="quranSearch"
+                    placeholder="ابحث عن سورة..."
+                    oninput="searchSurahs()"
+                >
+
+            </div>
+
+
+            <div
+                id="surahList"
+                class="surah-list"
+            ></div>
+
+
+            <div
+                id="surahReader"
+                class="surah-reader"
+                style="display:none;"
+            >
+
+                <button
+                    class="back-quran"
+                    onclick="closeSurah()"
+                >
+                    ← العودة إلى السور
+                </button>
+
+
+                <div class="surah-header">
+
+                    <div
+                        id="surahBismillah"
+                        class="surah-bismillah"
+                    >
+                        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                    </div>
+
+
+                    <h2 id="surahTitle">
+                        سورة
+                    </h2>
+
+
+                    <p id="surahInfo"></p>
+
+                </div>
+
+
+                <div
+                    id="ayahContainer"
+                    class="ayah-container"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PEOPLE ================= -->
+
+        <section id="people" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    🤍
+                </div>
+
+                <h2>
+                    رحمهم الله
+                </h2>
+
+                <p>
+                    اللهم ارحم والدي وأختي وأخي
+                </p>
+
+            </div>
+
+
+            <div class="people-list">
+
+                <article class="person-card">
+
+                    <div class="person-image">
+                        🤍
+                    </div>
+
+                    <div class="person-info">
+
+                        <span>
+                            رحمه الله
+                        </span>
+
+                        <h3>
+                            والدي
+                        </h3>
+
+                        <p>
+                            اللهم اغفر له وارحمه وأسكنه
+                            الفردوس الأعلى.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="person-card">
+
+                    <div class="person-image">
+                        🤍
+                    </div>
+
+                    <div class="person-info">
+
+                        <span>
+                            رحمها الله
+                        </span>
+
+                        <h3>
+                            أختي
+                        </h3>
+
+                        <p>
+                            اللهم ارحمها واغفر لها
+                            واجعلها من أهل الجنة.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="person-card">
+
+                    <div class="person-image">
+                        🤍
+                    </div>
+
+                    <div class="person-info">
+
+                        <span>
+                            رحمه الله
+                        </span>
+
+                        <h3>
+                            أخي مصطفى
+                        </h3>
+
+                        <p>
+                            اللهم ارحمه واغفر له
+                            وأسكنه فسيح جناتك.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="special-message">
+
+                <div>🤍</div>
+
+                <h3>
+                    اللهم ارحمهم جميعًا
+                </h3>
+
+                <p>
+                    اللهم اغفر لهم وارحمهم،
+                    واجعل قبورهم نورًا وراحة،
+                    واجمعنا بهم في جناتك.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    🔗
+                </div>
+
+                <h2>
+                    التواصل
+                </h2>
+
+                <p>
+                    تابعني عبر حساباتي
+                </p>
+
+            </div>
+
+
+            <div class="social-list">
+
+                <a
+                    class="social-card instagram"
+                    href="https://www.instagram.com/youppa.x0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <span>Instagram</span>
+
+                    <strong>
+                        @youppa.x0
+                    </strong>
+
+                    <small>
+                        فتح الحساب
+                    </small>
+
+                </a>
+
+
+                <a
+                    class="social-card facebook"
+                    href="https://www.facebook.com/bensalemayoub01"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <span>Facebook</span>
+
+                    <strong>
+                        bensalemayoub01
+                    </strong>
+
+                    <small>
+                        فتح الحساب
+                    </small>
+
+                </a>
+
+
+                <a
+                    class="social-card tiktok"
+                    href="https://www.tiktok.com/@ayoubbensalem011"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <span>TikTok</span>
+
+                    <strong>
+                        @ayoubbensalem011
+                    </strong>
+
+                    <small>
+                        فتح الحساب
+                    </small>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SETTINGS ================= -->
+
+        <section id="settings" class="page">
+
+            <div class="page-title">
+
+                <div class="big-page-icon">
+                    ⚙️
+                </div>
+
+                <h2>
+                    الإعدادات
+                </h2>
+
+                <p>
+                    خصص التطبيق كما تريد
+                </p>
+
+            </div>
+
+
+            <div class="settings-list">
+
+                <div class="setting-item">
+
+                    <div class="setting-icon">
+                        🌙
+                    </div>
+
+                    <div class="setting-info">
+
+                        <strong>
+                            الوضع الليلي
+                        </strong>
+
+                        <small>
+                            تغيير مظهر التطبيق
+                        </small>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input
+                            type="checkbox"
+                            id="darkToggle"
+                            onchange="toggleDarkMode()"
+                        >
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+                <div class="setting-item">
+
+                    <div class="setting-icon">
+                        ⭐
+                    </div>
+
+                    <div class="setting-info">
+
+                        <strong>
+                            المفضلة
+                        </strong>
+
+                        <small>
+                            عرض الأدعية المحفوظة
+                        </small>
+
+                    </div>
+
+                    <button
+                        class="setting-button"
+                        onclick="openFavorites()"
+                    >
+                        فتح
+                    </button>
+
+                </div>
+
+
+                <div class="setting-item">
+
+                    <div class="setting-icon">
+                        🔄
+                    </div>
+
+                    <div class="setting-info">
+
+                        <strong>
+                            الدعاء المحفوظ
+                        </strong>
+
+                        <small>
+                            استكمال آخر دعاء قرأته
+                        </small>
+
+                    </div>
+
+                    <button
+                        class="setting-button"
+                        onclick="openSavedDua()"
+                    >
+                        فتح
+                    </button>
+
+                </div>
+
+
+                <div class="setting-item">
+
+                    <div class="setting-icon">
+                        🗑️
+                    </div>
+
+                    <div class="setting-info">
+
+                        <strong>
+                            إعادة البيانات
+                        </strong>
+
+                        <small>
+                            تصفير عداد الأذكار والدعاء
+                        </small>
+
+                    </div>
+
+                    <button
+                        class="setting-button danger"
+                        onclick="resetAll()"
+                    >
+                        إعادة
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="app-info">
+
+                <strong>
+                    صدقة جارية
+                </strong>
+
+                <p>
+                    اللهم اجعل هذا العمل خالصًا لوجهك
+                    الكريم، واجعل ثوابه لمن نحب.
+                </p>
+
+                <small>
+                    الإصدار
+                    <span data-app-version>1.0</span>
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= BOTTOM NAV ================= -->
+
+    <nav class="bottom-nav">
+
+        <button
+            class="nav-button active"
+            data-page="home"
+            onclick="openPage('home', this)"
+        >
+            <span>🏠</span>
+            <small>الرئيسية</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="duas"
+            onclick="openPage('duas', this)"
+        >
+            <span>🤲</span>
+            <small>الأدعية</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="favorites"
+            onclick="openFavorites(this)"
+        >
+            <span>⭐</span>
+            <small>المفضلة</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="quran"
+            onclick="openPage('quran', this)"
+        >
+            <span>📖</span>
+            <small>القرآن</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="adhkar"
+            onclick="openPage('adhkar', this)"
+        >
+            <span>📿</span>
+            <small>الذكر</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="people"
+            onclick="openPage('people', this)"
+        >
+            <span>🤍</span>
+            <small>رحمهم الله</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="contact"
+            onclick="openPage('contact', this)"
+        >
+            <span>🔗</span>
+            <small>التواصل</small>
+        </button>
+
+
+        <button
+            class="nav-button"
+            data-page="settings"
+            onclick="openPage('settings', this)"
+        >
+            <span>⚙️</span>
+            <small>الإعدادات</small>
+        </button>
+
+    </nav>
+
+
+    <div id="toast" class="toast">
+        تم
+    </div>
+
+
+    <script src="script.js"></script>
+
+</div>
+
+</body>
+</html>
